@@ -5,6 +5,14 @@ public class ATMEncap {
 	private String accNumber;
 	private double balance;
 	private String pin;
+	
+	public ATMEncap(String accHolderName, String accNumber, double balance, String pin) {
+		super();
+		this.accHolderName = accHolderName;
+		this.accNumber = accNumber;
+		this.balance = balance;
+		this.pin = pin;
+	}
 
 	public void setAccHolderName(String accHolderName) {
 		this.accHolderName = accHolderName;
@@ -37,5 +45,13 @@ public class ATMEncap {
 	public String getPin() {
 		return pin;
 	}
+
+	@Override
+	public String toString() {
+		// TODO Auto-generated method stub
+		return super.toString();
+	}
+
+	
 
 }

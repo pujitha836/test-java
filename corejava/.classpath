@@ -5,7 +5,7 @@
 			<attribute name="module" value="true"/>
 		</attributes>
 	</classpathentry>
-	<classpathentry excluding="com/sql/" kind="src" path="src"/>
+	<classpathentry excluding="com/sql/|LibraryManagementOops/" kind="src" path="src"/>
 	<classpathentry kind="lib" path="C:/Users/pusul/Downloads/mysql-connector-j-9.7.0/mysql-connector-j-9.7.0/mysql-connector-j-9.7.0.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
